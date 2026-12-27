@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hola, soy Marco 👋
+# Hola, soy Marco
 
 ### Administrador de Infraestructura TI · Microsoft 365 · Entra ID · Active Directory · Intune
 
@@ -9,13 +9,13 @@ Ingeniero en Sistemas Computacionales. Opero la infraestructura TI de un centro 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-marco--antonio--velazquez-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marco-antonio-velazquez)
 ![CCNA](https://img.shields.io/badge/Cisco-CCNA-1BA0D7?logo=cisco&logoColor=white)
 ![Ethical Hacker](https://img.shields.io/badge/Cisco-Ethical%20Hacker-1BA0D7?logo=cisco&logoColor=white)
-![Estado de México](https://img.shields.io/badge/📍-Estado%20de%20México-555)
+![Estado de México](https://img.shields.io/badge/Ubicación-Estado%20de%20México-555)
 
 </div>
 
 ![Métricas de GitHub](/github-metrics.svg)
 
-## 🛠️ Con qué trabajo
+## Con qué trabajo
 
 - **Identidad y Microsoft 365:** Entra ID (Azure AD), MFA, Active Directory, GPOs, OneDrive, SharePoint
 - **Dispositivos:** Microsoft Intune (MDM), Windows 10/11, despliegue masivo, impresoras Zebra, equipos RF
@@ -28,7 +28,7 @@ Ingeniero en Sistemas Computacionales. Opero la infraestructura TI de un centro 
   <img src="https://skillicons.dev/icons?i=powershell,windows,azure,git,github,githubactions,php,js,html,css,mysql,threejs,vscode&perline=13" alt="Tecnologías" />
 </p>
 
-## 📌 Proyectos
+## Proyectos
 
 | Proyecto | Qué es | Tecnología |
 |---|---|---|
@@ -38,7 +38,7 @@ Ingeniero en Sistemas Computacionales. Opero la infraestructura TI de un centro 
 | [**TransLogix**](https://github.com/WaOpxX001/TransLogix) | Proyecto de titulación: gestión de transporte y gastos con roles y API REST | PHP · MySQL · JavaScript |
 | [**constructora-rajim**](https://github.com/WaOpxX001/constructora-rajim) | Sitio web de una constructora con recorrido 3D, SEO local y formulario de cotización | three.js · PHP · JavaScript |
 
-## 🎓 Certificaciones
+## Certificaciones
 
 - CCNA: Enterprise Networking, Security and Automation · Cisco (2025)
 - Ethical Hacker · Cisco Networking Academy (2025)
